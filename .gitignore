@@ -1,0 +1,16 @@
+node_modules
+.next
+.vercel
+.env*
+!.env.example
+*.tsbuildinfo
+supabase/.temp/
+__pycache__/
+
+
+.vercel
+.env*
+data/research-candidates.json
+research-run/
+supabase/.branches/
+!.env.example

@@ -1,0 +1,674 @@
+{
+  "guides": [
+    {
+      "slug": "how-to-choose-a-truck-accident-lawyer",
+      "title": "How to choose a truck accident lawyer",
+      "description": "Ask who would investigate the crash, what work they have done on similar cases, and how the firm would charge you.",
+      "sections": [
+        {
+          "heading": "Ask about the lawyer’s own role",
+          "body": "Ask for an example involving the same kind of vehicle or evidence as your case. Who interviewed the witnesses? Who obtained the carrier’s records? A specific account helps you distinguish the work the lawyer personally did from the work of the firm."
+        },
+        {
+          "heading": "Check the name on the agreement",
+          "body": "Ask which attorney would manage the case and which state licenses they hold. Look up that person in the relevant licensing directory. If the firm expects another office to handle the matter, ask for that attorney’s name and how the arrangement affects fees."
+        },
+        {
+          "heading": "Compare the next steps",
+          "body": "Give each firm the same short description of the crash. Write down its proposed first step, who would contact you, how often you would hear from them, and how you could reach the person handling the file. Ask for the proposed fee agreement to read before deciding."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Federal Trade Commission · Hiring a lawyer",
+          "url": "https://consumer.ftc.gov/articles/hiring-lawyer"
+        },
+        {
+          "label": "State Bar of California · Working with an attorney",
+          "url": "https://www.calbar.ca.gov/public/legal-resources/working-attorney"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "category": "Choosing counsel"
+    },
+    {
+      "slug": "what-to-do-after-a-truck-accident",
+      "title": "What to do after a truck accident",
+      "description": "Attend to immediate safety first. When it is safe, keep the details that will help you identify the vehicles, locate the report, and describe what happened.",
+      "sections": [
+        {
+          "heading": "At the scene",
+          "body": "Call 911 if anyone is injured or there is immediate danger. Follow responders’ instructions. Once you can safely do so, exchange driver and insurance details, record witness contact information, and photograph the scene from a safe location."
+        },
+        {
+          "heading": "Identify the truck and trailer",
+          "body": "Keep photos of any visible company name, USDOT number, license plates and trailer markings. The company name on a trailer may differ from the name on the tractor. Preserve the original photos so the full markings remain available."
+        },
+        {
+          "heading": "Start one record of the claim",
+          "body": "Note the investigating agency and crash report number. Contact your insurer and keep a dated record of conversations, the claim number, and documents requested. Put correspondence and receipts with that record so you can find them during a consultation."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Texas Department of Insurance · After a wreck",
+          "url": "https://www.tdi.texas.gov/tips/what-to-do-after-a-wreck.html"
+        },
+        {
+          "label": "Texas Department of Insurance · Filing an insurance claim",
+          "url": "https://tdi.texas.gov/blog/file-an-insurance-claim.html"
+        },
+        {
+          "label": "FMCSA · SAFER Company Snapshot",
+          "url": "https://safer.fmcsa.dot.gov/Companysnapshot.aspx"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "category": "First steps"
+    },
+    {
+      "slug": "truck-accident-black-box-evidence",
+      "title": "What a truck’s electronic log can tell you",
+      "description": "A driver’s electronic duty log can help establish a timeline. Speed, braking and video may come from different equipment.",
+      "sections": [
+        {
+          "heading": "Identify the record you need",
+          "body": "An electronic logging device records duty status and captures information such as time, vehicle mileage, engine hours and location at specified intervals. The federal ELD rule does not require a record of the truck’s braking or steering. Ask which systems the truck actually carried."
+        },
+        {
+          "heading": "Match the log to other records",
+          "body": "A dispatch message, fuel receipt or shipping document may put the truck at a particular place or time. Note who might hold each item. A lawyer can assess whether the records are available, how to request them, and whether their times line up."
+        },
+        {
+          "heading": "Ask about preservation early",
+          "body": "FMCSA generally requires carriers to retain duty records and supporting documents for six months. That rule concerns particular records. Video and other systems may follow different schedules. Tell counsel which evidence you know exists and identify witnesses who may have their own copies."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FMCSA · Electronic logging device functions",
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-functions-faqs"
+        },
+        {
+          "label": "FMCSA · Supporting documents",
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/supporting-documents"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "category": "Evidence"
+    },
+    {
+      "slug": "understanding-contingency-fees",
+      "title": "Reading a contingency fee agreement",
+      "description": "Ask the lawyer to show you how their fee and the expenses of the case would affect your share of a recovery.",
+      "sections": [
+        {
+          "heading": "Identify the fee and when it changes",
+          "body": "A contingency fee usually gives the lawyer an agreed share of a recovery. Look for the percentage, any change if a case goes to trial or appeal, and what work the agreement covers. Ask for the terms in writing."
+        },
+        {
+          "heading": "Do the arithmetic together",
+          "body": "Suppose a recovery is $100,000, expenses are $10,000 and the example fee is 30%. If the fee applies to the full recovery, $60,000 remains after both deductions. If expenses come out first and the fee applies to $90,000, $63,000 remains before other obligations. Ask which approach your agreement uses."
+        },
+        {
+          "heading": "Ask about an unsuccessful case",
+          "body": "Experts and filing fees can create expenses even if a case produces no recovery. Ask who advances these expenses, who ultimately pays, and which large expenditures require your approval. Ask for a copy of the signed agreement."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Federal Trade Commission · Hiring a lawyer",
+          "url": "https://consumer.ftc.gov/articles/hiring-lawyer"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "category": "Fees and process"
+    },
+    {
+      "slug": "identify-a-motor-carrier",
+      "title": "Looking up the company on a truck",
+      "description": "A USDOT number can help you identify a motor carrier even when multiple businesses use similar names.",
+      "sections": [
+        {
+          "heading": "Start with the identifying number",
+          "body": "Read the USDOT number from an existing photo, exchange sheet or report. Use the free federal Company Snapshot search and compare the legal name and any trade name with the markings on the vehicle."
+        },
+        {
+          "heading": "Keep the result in context",
+          "body": "Save the lookup date and the fields you used to identify the carrier. The snapshot includes company information, inspections and crash counts. These figures describe the carrier and cannot resolve responsibility for an individual collision."
+        },
+        {
+          "heading": "Keep separate names separate",
+          "body": "If you see a different business on the trailer, shipping documents or insurance paperwork, note which item named each business. Bring the list and original documents to counsel so they can investigate each company’s role."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FMCSA · SAFER Company Snapshot",
+          "url": "https://safer.fmcsa.dot.gov/Companysnapshot.aspx"
+        },
+        {
+          "label": "FMCSA · SAFER frequently asked questions",
+          "url": "https://safer.fmcsa.dot.gov/FAQ.aspx"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "category": "Carrier records"
+    },
+    {
+      "slug": "fmcsa-hours-of-service",
+      "title": "How federal driving-hour limits work",
+      "description": "The federal rules for covered property carriers distinguish time driving from the longer window in which a driver may drive.",
+      "sections": [
+        {
+          "heading": "Read both clocks",
+          "body": "Under the general rule, a covered property-carrying driver can drive up to 11 hours after 10 consecutive hours off duty. Driving generally must also fit within a 14-hour window that starts when the driver comes on duty. Time spent loading can use up part of that window."
+        },
+        {
+          "heading": "Check the break and exceptions",
+          "body": "The general break rule calls for a qualifying 30-minute interruption after eight cumulative hours of driving without such an interruption. Short-haul operations, sleeper berths and adverse conditions have specific provisions. Identifying the operation matters before applying a limit."
+        },
+        {
+          "heading": "Reconstruct the workday",
+          "body": "A delivery receipt may show when unloading happened while the duty log shows the period the driver marked as on duty. Comparing the two can help a lawyer identify gaps to investigate. A log entry alone cannot determine why a crash occurred."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FMCSA · Hours-of-service limits and exceptions",
+          "url": "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations"
+        },
+        {
+          "label": "FMCSA · Supporting documents",
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/supporting-documents"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "category": "Federal rules"
+    }
+  ],
+  "laws": [
+    {
+      "slug": "texas",
+      "title": "Texas truck crash records and filing deadlines",
+      "description": "Where to request the officer’s report, obtain other incident records, and check the general Texas personal injury filing period.",
+      "sections": [
+        {
+          "heading": "Get the officer’s crash report",
+          "body": "TxDOT keeps Texas peace officer crash reports. People involved in a crash and other eligible requesters may use the state’s Crash Report Online Purchase System. Keep the crash date, names, location and report number together when you search."
+        },
+        {
+          "heading": "Locate video and scene photographs",
+          "body": "TxDOT directs requests for officer dashcam video, field notes and scene photographs to the investigating agency. Identify that agency from the report and keep its name with your request. Ordering a report from TxDOT does not also order these materials."
+        },
+        {
+          "heading": "Discuss the filing period with counsel",
+          "body": "Texas Civil Practice and Remedies Code § 16.003 generally allows two years from accrual for a personal injury suit. Subsection (b) addresses injury resulting in death separately. Ask a Texas lawyer to identify the applicable claim, accrual date and any earlier notice obligations."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Texas Department of Transportation · Crash records",
+          "url": "https://www.txdot.gov/data-maps/crash-reports-records.html"
+        },
+        {
+          "label": "Texas Legislature · Civil Practice and Remedies Code § 16.003",
+          "url": "https://statutes.capitol.texas.gov/docviewer/?docName=CP.16.htm"
+        },
+        {
+          "label": "State Bar of Texas · Find a lawyer",
+          "url": "https://www.texasbar.com/AM/Template.cfm?ContentID=23219&Section=Find_A_Lawyer&Template=%2FCM%2FHTMLDisplay.cfm"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "state": "Texas",
+      "stateCode": "TX"
+    },
+    {
+      "slug": "california",
+      "title": "California truck crash reports and civil claims",
+      "description": "Identify the agency that investigated the collision and the time limit that applies to the party you may need to pursue.",
+      "sections": [
+        {
+          "heading": "Request a CHP collision investigation",
+          "body": "A driver, passenger or other qualifying party can request a California Highway Patrol report using form CHP 190. Include the requested identification, crash date and location. A CHP office can help with a CHP-investigated collision elsewhere in California."
+        },
+        {
+          "heading": "Find records from a different agency",
+          "body": "If city police investigated, request their report from that department. When the agency is unclear, CHP suggests asking the local department or a CHP office to help identify it."
+        },
+        {
+          "heading": "Check for a public agency",
+          "body": "California Courts describes two years from injury as the usual personal injury filing period. A claim against a public agency can require a much earlier administrative filing. Tell counsel about any government vehicle, employer or public entity involved as soon as you can."
+        }
+      ],
+      "sources": [
+        {
+          "label": "California Highway Patrol · Collision report requests",
+          "url": "https://www.chp.ca.gov/Notify-CHP/Collision-Report-CHP-190"
+        },
+        {
+          "label": "California Courts · Personal injury cases",
+          "url": "https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury"
+        },
+        {
+          "label": "State Bar of California · Working with an attorney",
+          "url": "https://www.calbar.ca.gov/public/legal-resources/working-attorney"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "state": "California",
+      "stateCode": "CA"
+    },
+    {
+      "slug": "florida",
+      "title": "Florida crash report access and negligence claims",
+      "description": "Florida’s procedure for obtaining a recent crash report and its change to the negligence filing period affect different steps after a collision.",
+      "sections": [
+        {
+          "heading": "Request a recently filed report",
+          "body": "Florida’s crash report form lists the people eligible to obtain a report within 60 days of filing, including people involved in the collision and their legal representatives. Use the state form or follow its link to the Florida Crash Portal. Have the crash date, county and agency case number handy."
+        },
+        {
+          "heading": "Identify when the claim arose",
+          "body": "Florida’s 2026 statute lists negligence actions under the two-year period in § 95.11(5)(a). The 2023 change from four years to two applies to causes of action accruing after March 24, 2023. Ask a lawyer which version and accrual date apply to your circumstances."
+        },
+        {
+          "heading": "Check the attorney’s eligibility",
+          "body": "The Florida Bar’s directory includes an eligibility filter and searches by name or location. Match the person to the firm, then discuss who would handle the claim and which deadlines the firm would calendar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Florida Highway Safety and Motor Vehicles · Crash report request",
+          "url": "https://www.flhsmv.gov/pdf/forms/94010ada.pdf"
+        },
+        {
+          "label": "Florida Senate · Florida Statutes § 95.11",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/95.11"
+        },
+        {
+          "label": "Florida House · 2023 negligence limitations change",
+          "url": "https://www.flsenate.gov/Session/Bill/2023/837/Analyses/h0837z.CJS.PDF"
+        },
+        {
+          "label": "The Florida Bar · Lawyer directory",
+          "url": "https://www.floridabar.org/directories/find-mbr/"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "state": "Florida",
+      "stateCode": "FL"
+    },
+    {
+      "slug": "georgia",
+      "title": "Georgia truck crash records and injury claims",
+      "description": "The investigating agency helps determine where to request a Georgia crash report and which office may hold photographs.",
+      "sections": [
+        {
+          "heading": "Find the investigating post",
+          "body": "For a Georgia State Patrol investigation, contact a patrol post or the Department of Public Safety Open Records Unit. For other crash reports the department directs requesters to Georgia DOT’s Crash Reporting Unit. Access depends on the requester’s eligibility."
+        },
+        {
+          "heading": "Ask for the records you need",
+          "body": "When requesting photographs or other materials from Public Safety, describe the records, date, county and parties involved. Include the incident number if you know it. This helps the office locate materials from the correct investigation."
+        },
+        {
+          "heading": "Identify the date your claim accrued",
+          "body": "Georgia Code § 9-3-33 generally gives two years after a personal injury claim accrues. A lawyer can assess when that happened, whether a separate advance notice is required and whether exceptions apply. The State Bar of Georgia directory gives membership and public discipline information."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Georgia Department of Public Safety · Open records requests",
+          "url": "https://dps.georgia.gov/ask-us/how-do-i-submit-open-records-request"
+        },
+        {
+          "label": "U.S. Court of Appeals · Georgia personal injury limitations under § 9-3-33",
+          "url": "https://media.ca11.uscourts.gov/opinions/unpub/files/202311102.pdf"
+        },
+        {
+          "label": "State Bar of Georgia · Member directory",
+          "url": "https://www.gabar.org/member-directory"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "state": "Georgia",
+      "stateCode": "GA"
+    },
+    {
+      "slug": "illinois",
+      "title": "Illinois truck crash reports and personal injury actions",
+      "description": "The investigating agency’s name on the motorist report points you to the right records office in Illinois.",
+      "sections": [
+        {
+          "heading": "Read the investigating agency field",
+          "body": "On the motorist report, look at the upper-left field marked “Investigated By.” Use the State Police report service if it names Illinois State Police. For a local department, contact that agency. Without the motorist report, contact the State Police Patrol Records Unit to check whether it handled the crash."
+        },
+        {
+          "heading": "Understand the general time limit",
+          "body": "Section 13-202 of the Illinois Code of Civil Procedure generally gives two years from accrual for an action seeking damages for injury to a person. An attorney can identify a different governing statute, exception or earlier requirement that applies to your claim."
+        },
+        {
+          "heading": "Verify the person handling the matter",
+          "body": "The Illinois Attorney Registration and Disciplinary Commission lets you search by name and filter for authorization to practice. Look up the individual who would take responsibility for your case and ask how the firm would obtain the crash records."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Illinois State Police · Obtain a crash report",
+          "url": "https://isp.illinois.gov/CrashReports/EPay"
+        },
+        {
+          "label": "Illinois General Assembly · 735 ILCS 5/13-202",
+          "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/073500050K13-202.htm"
+        },
+        {
+          "label": "Illinois Attorney Registration and Disciplinary Commission · Lawyer search",
+          "url": "https://iardc.org/Lawyer/Search?IsRecentSearch=False"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "state": "Illinois",
+      "stateCode": "IL"
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "first-meeting",
+      "question": "What should I bring to an initial consultation?",
+      "answer": "Bring a short timeline, the crash report or report number, contact information for witnesses, photographs and any insurer correspondence. Ask the office which documents it can receive securely and whether the first meeting has a charge.",
+      "category": "Hiring a lawyer",
+      "sources": [
+        {
+          "label": "Federal Trade Commission · Hiring a lawyer",
+          "url": "https://consumer.ftc.gov/articles/hiring-lawyer"
+        },
+        {
+          "label": "Texas Department of Insurance · After a wreck",
+          "url": "https://www.tdi.texas.gov/tips/what-to-do-after-a-wreck.html"
+        }
+      ],
+      "jurisdiction": "US",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "check-license",
+      "question": "How can I check a lawyer’s license?",
+      "answer": "Look up the individual by full name or bar number in the licensing directory for the state where they would practice. Compare the firm and contact details, then read the status and any public discipline information.",
+      "category": "Hiring a lawyer",
+      "sources": [
+        {
+          "label": "State Bar of California · Working with an attorney",
+          "url": "https://www.calbar.ca.gov/public/legal-resources/working-attorney"
+        },
+        {
+          "label": "State Bar of Texas · Find a lawyer",
+          "url": "https://www.texasbar.com/AM/Template.cfm?ContentID=23219&Section=Find_A_Lawyer&Template=%2FCM%2FHTMLDisplay.cfm"
+        },
+        {
+          "label": "Illinois Attorney Registration and Disciplinary Commission · Lawyer search",
+          "url": "https://iardc.org/Lawyer/Search?IsRecentSearch=False"
+        }
+      ],
+      "jurisdiction": "US",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "contingency-costs",
+      "question": "Can case expenses be separate from a contingency fee?",
+      "answer": "Yes. A fee agreement can treat expert fees, filing charges and other expenses separately. Ask who pays if there is no recovery and whether expenses come out before or after the attorney’s percentage is calculated.",
+      "category": "Fees",
+      "sources": [
+        {
+          "label": "Federal Trade Commission · Hiring a lawyer",
+          "url": "https://consumer.ftc.gov/articles/hiring-lawyer"
+        }
+      ],
+      "jurisdiction": "US",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "office-contact",
+      "question": "How do I find out who will actually handle my case?",
+      "answer": "Ask who would sign the engagement agreement, who would handle day-to-day questions, and whether another firm would perform any of the work. Ask how you would receive updates and get that arrangement in writing.",
+      "category": "Hiring a lawyer",
+      "sources": [
+        {
+          "label": "Federal Trade Commission · Hiring a lawyer",
+          "url": "https://consumer.ftc.gov/articles/hiring-lawyer"
+        },
+        {
+          "label": "State Bar of California · Working with an attorney",
+          "url": "https://www.calbar.ca.gov/public/legal-resources/working-attorney"
+        }
+      ],
+      "jurisdiction": "US",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "eld-braking",
+      "question": "Does an electronic driver log show when the truck braked?",
+      "answer": "Federal ELD specifications do not require braking, steering or speed data. ELDs primarily document duty status. Ask which other recorders or cameras were on the specific truck if the braking sequence matters.",
+      "category": "Evidence",
+      "sources": [
+        {
+          "label": "FMCSA · Electronic logging device functions",
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-functions-faqs"
+        }
+      ],
+      "jurisdiction": "US",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "log-retention",
+      "question": "How long do carriers keep driver duty records?",
+      "answer": "FMCSA’s general retention period for a carrier’s driver duty records and supporting documents is six months. Other materials can have different retention periods. Tell counsel promptly which records might matter to your case.",
+      "category": "Evidence",
+      "sources": [
+        {
+          "label": "FMCSA · Supporting documents",
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/supporting-documents"
+        }
+      ],
+      "jurisdiction": "US",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "carrier-number",
+      "question": "Where can I look up a truck’s USDOT number?",
+      "answer": "Enter the number in FMCSA’s free Company Snapshot lookup. Compare the legal and trade names it returns with your photographs and report. Record when you looked them up because company information can change.",
+      "category": "Carrier records",
+      "sources": [
+        {
+          "label": "FMCSA · SAFER Company Snapshot",
+          "url": "https://safer.fmcsa.dot.gov/Companysnapshot.aspx"
+        },
+        {
+          "label": "FMCSA · SAFER frequently asked questions",
+          "url": "https://safer.fmcsa.dot.gov/FAQ.aspx"
+        }
+      ],
+      "jurisdiction": "US",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "fatal-crash-definition",
+      "question": "Why do fatal crash and fatality counts differ?",
+      "answer": "A fatal crash is a single qualifying event. Two people dying in the same collision add one event to the crash count and two deaths to the fatality count. FARS includes a qualifying death within 30 days of a traffic crash.",
+      "category": "Research",
+      "sources": [
+        {
+          "label": "NHTSA · Fatality Analysis Reporting System",
+          "url": "https://www.nhtsa.gov/crash-data-systems/fatality-analysis-reporting-system"
+        }
+      ],
+      "jurisdiction": "US",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "texas-officer-video",
+      "question": "Does ordering a Texas crash report include officer video?",
+      "answer": "TxDOT keeps the crash report. It directs requests for incident video, scene photographs and field notes to the investigating agency. Use the agency and incident number on the report to identify the right office.",
+      "category": "State records",
+      "sources": [
+        {
+          "label": "Texas Department of Transportation · Crash records",
+          "url": "https://www.txdot.gov/data-maps/crash-reports-records.html"
+        }
+      ],
+      "jurisdiction": "TX",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "chp-reports",
+      "question": "Can CHP supply a city police collision report?",
+      "answer": "CHP provides reports for crashes it investigated. Request a city police report from the investigating police department. A CHP or local police office can help identify which agency responded.",
+      "category": "State records",
+      "sources": [
+        {
+          "label": "California Highway Patrol · Collision report requests",
+          "url": "https://www.chp.ca.gov/Notify-CHP/Collision-Report-CHP-190"
+        }
+      ],
+      "jurisdiction": "CA",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "florida-report-access",
+      "question": "Can a person in a Florida crash obtain the report within 60 days?",
+      "answer": "Yes. Florida lists people involved in the collision among those eligible to request a recently filed report. Its sworn statement explains eligibility, proof required and the request process.",
+      "category": "State records",
+      "sources": [
+        {
+          "label": "Florida Highway Safety and Motor Vehicles · Crash report request",
+          "url": "https://www.flhsmv.gov/pdf/forms/94010ada.pdf"
+        }
+      ],
+      "jurisdiction": "FL",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "georgia-photos",
+      "question": "How do I request photos from a Georgia State Patrol investigation?",
+      "answer": "Send a records request to the Georgia Department of Public Safety Open Records Unit. Specify photographs and provide the incident date and location, involved names and case number if available.",
+      "category": "State records",
+      "sources": [
+        {
+          "label": "Georgia Department of Public Safety · Open records requests",
+          "url": "https://dps.georgia.gov/ask-us/how-do-i-submit-open-records-request"
+        }
+      ],
+      "jurisdiction": "GA",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    },
+    {
+      "slug": "illinois-report-agency",
+      "question": "Who has my Illinois crash report?",
+      "answer": "Check the investigating agency field on the motorist report. Illinois State Police provides reports for its own investigations. Contact the agency named there if another department handled the crash.",
+      "category": "State records",
+      "sources": [
+        {
+          "label": "Illinois State Police · Obtain a crash report",
+          "url": "https://isp.illinois.gov/CrashReports/EPay"
+        }
+      ],
+      "jurisdiction": "IL",
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null
+    }
+  ],
+  "research": [
+    {
+      "slug": "fatal-large-truck-crashes-five-states-2022",
+      "title": "Fatal large-truck crashes in five states",
+      "description": "Texas, California, Florida, Georgia and Illinois recorded 1,878 fatal crashes involving large trucks in 2022. Explore the state counts and download the figures.",
+      "sections": [
+        {
+          "heading": "What the five states account for",
+          "body": "The five states accounted for 35.4% of the 5,311 qualifying crashes across the 50 states and the District of Columbia. Texas recorded 691, followed by California at 406. The denominator excludes territories so it covers the same U.S. state geography used for the comparison."
+        },
+        {
+          "heading": "How the table was built",
+          "body": "We selected the five launch states from FMCSA’s all-state summary, using calendar year 2022, FARS, all carrier domiciles and large trucks. We extracted the fatal crash count for each state, summed the five rows and divided by the report’s states-and-DC subtotal. The underlying report identifies its snapshot as 2024 FARS data."
+        },
+        {
+          "heading": "What qualifies as a fatal crash",
+          "body": "FARS counts crashes on trafficways open to the public when someone dies within 30 days. A large truck has a gross vehicle weight rating above 10,000 pounds. A crash involving multiple large trucks is one crash. The person killed may have been outside the truck."
+        },
+        {
+          "heading": "Why a count cannot measure driving risk",
+          "body": "The table has no measure of traffic exposure, such as truck miles traveled in each state. A state with more trucks on its roads can record more collisions. The counts tell us where fatal events occurred. They cannot determine fault, an individual driver’s risk, or the merits of a claim."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FMCSA · FARS all-state summary for calendar year 2022",
+          "url": "https://ai.fmcsa.dot.gov/crashstatistics/Tables/GetReportAllStatesTable?is_pdf=true&q.carrier_type=&q.carrier_type_text=&q.crash_type=&q.crash_type_id=1&q.datasource=2&q.datasource_id=2&q.description=&q.domicile=ALL&q.domicile_text=All+Domiciles&q.measure_id=1&q.measure_text=Vehicles&q.number_of_vehicles=99&q.operation_id=&q.operation_text=&q.report_date=2022&q.report_date_text=2019%7C2023&q.report_desc=&q.report_id=1&q.state=AllStates&q.state_text=All+States&q.time_period_id=2&q.title=&q.vehicle_type=2&q.vehicle_type_text=Large+Trucks"
+        },
+        {
+          "label": "NHTSA · Fatality Analysis Reporting System",
+          "url": "https://www.nhtsa.gov/crash-data-systems/fatality-analysis-reporting-system"
+        },
+        {
+          "label": "FMCSA · Large Truck and Bus Crash Facts, definitions",
+          "url": "https://www.fmcsa.dot.gov/safety/data-and-statistics/large-truck-and-bus-crash-facts-2022-1"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-28",
+      "legalReviewer": null,
+      "rows": [
+        {
+          "label": "California",
+          "value": 406
+        },
+        {
+          "label": "Florida",
+          "value": 340
+        },
+        {
+          "label": "Georgia",
+          "value": 242
+        },
+        {
+          "label": "Illinois",
+          "value": 199
+        },
+        {
+          "label": "Texas",
+          "value": 691
+        }
+      ],
+      "columns": [
+        "State",
+        "Fatal crashes"
+      ],
+      "unit": "fatal crashes involving large trucks",
+      "year": 2022,
+      "csv": "/research/fatal-large-truck-crashes-2022.csv"
+    }
+  ]
+}

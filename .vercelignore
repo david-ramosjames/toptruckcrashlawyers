@@ -1,0 +1,9 @@
+node_modules
+.next
+.env*
+supabase/.temp
+scripts/__pycache__
+
+data/research-candidates.json
+research-run/
+.git

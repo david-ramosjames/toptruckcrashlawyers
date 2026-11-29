@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Jon Papin",
+    "firm": "The Vrdolyak Law Group",
+    "sourceUrl": "https://www.vlglaw.com/jon-papin",
+    "city": "Chicago",
+    "stateCode": "IL",
+    "evidenceMarker": "commercial trucking",
+    "summary": "Jon Papin represents injured people and families in commercial trucking and wrongful death cases. His firm reports that he has tried trucking cases in Illinois state and federal courts."
+  },
+  {
+    "name": "Kevin P. Durkin",
+    "firm": "Clifford Law Offices",
+    "sourceUrl": "https://www.cliffordlaw.com/attorneys/kevin-p-durkin/",
+    "city": "Chicago",
+    "stateCode": "IL",
+    "evidenceMarker": "truck-car collision",
+    "summary": "Kevin Durkin handles transportation injury and wrongful death cases. His firm describes his trial work for a mother and her children injured in a collision involving a truck."
+  },
+  {
+    "name": "James I. Power",
+    "firm": "Power Rogers",
+    "sourceUrl": "https://www.powerrogers.com/our-attorneys/james-power/",
+    "city": "Chicago",
+    "stateCode": "IL",
+    "evidenceMarker": "semi-truck",
+    "summary": "James Power represents injured people and families at Power Rogers. His firm describes his work on a case involving a cyclist struck by a turning semi-truck."
+  },
+  {
+    "name": "Joseph A. Power Jr.",
+    "firm": "Power Rogers",
+    "sourceUrl": "https://www.powerrogers.com/our-attorneys/joseph-a-power-jr-/",
+    "city": "Chicago",
+    "stateCode": "IL",
+    "evidenceMarker": "trucking case",
+    "summary": "Joseph Power represents plaintiffs in Chicago. His firm describes trucking and transportation cases involving commercial drivers and the loading of cargo."
+  },
+  {
+    "name": "Said Sammy Farhat",
+    "firm": "The Truck Accident Law Firm",
+    "sourceUrl": "https://truckcrashlaw.com/said-farhat/",
+    "city": "Jacksonville",
+    "stateCode": "FL",
+    "evidenceMarker": "truck crashes",
+    "summary": "Said Farhat handles serious injury and wrongful death cases involving trucks and other commercial vehicles. His firm describes earlier defense work for insurance companies before he began representing injury clients."
+  }
+]
