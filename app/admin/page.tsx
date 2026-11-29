@@ -151,6 +151,20 @@ export default async function Admin({
           <a className="inline" href={r.record.sourceUrl}>
             {r.record.sourceLabel}
           </a>
+            {r.record.editorialReview && (
+              <aside className="notice">
+                <strong>Last reviewed {r.record.editorialReview.checkedAt}</strong>
+                <p>{r.record.editorialReview.reason}</p>
+                <div className="actions">
+                  {r.record.editorialReview.barUrl && (
+                    <a className="inline" href={r.record.editorialReview.barUrl}>Licensing source</a>
+                  )}
+                  {r.record.editorialReview.practiceUrl && (
+                    <a className="inline" href={r.record.editorialReview.practiceUrl}>Practice source</a>
+                  )}
+                </div>
+              </aside>
+            )}
           <Review table="research_candidates" id={r.key} />
           <Candidate id={r.key} data={r.record} />
         </details>
