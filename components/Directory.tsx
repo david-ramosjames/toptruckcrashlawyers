@@ -10,12 +10,14 @@ export default function Directory({
   compact?: boolean;
 }) {
   const [selected, set] = useState<string[]>([]);
+  const [ready, setReady] = useState(false);
   useEffect(() => {
     try {
       const ids = JSON.parse(sessionStorage.getItem("compare") || "[]");
       if (Array.isArray(ids))
         set(ids.filter((x) => typeof x === "string").slice(0, 3));
     } catch {}
+    setReady(true);
   }, []);
   function save(ids: string[]) {
     set(ids);
@@ -70,7 +72,10 @@ export default function Directory({
                 <input
                   type="checkbox"
                   checked={selected.includes(a.slug)}
-                  disabled={!selected.includes(a.slug) && selected.length >= 3}
+                  disabled={
+                    !ready ||
+                    (!selected.includes(a.slug) && selected.length >= 3)
+                  }
                   onChange={(e) =>
                     save(
                       e.target.checked

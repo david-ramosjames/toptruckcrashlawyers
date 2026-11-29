@@ -1,3 +1,4 @@
+import Candidate from "@/components/Candidate";
 import AdminTools from "@/components/AdminTools";
 import { authorizedDb } from "@/lib/editor";
 import { connected } from "@/lib/data";
@@ -54,6 +55,9 @@ export default async function Admin({
   const messages: Record<string, string> = {
     "weight-invalid": "Weights must total 100.",
     "bar-invalid": "A matching state bar evidence record is required.",
+    "candidate-saved": "Reviewed profile published.",
+    "candidate-invalid":
+      "Check for an existing profile and confirm the required evidence.",
     sent: "Check the authorized editor’s inbox for a sign-in link. Open it in this browser.",
     failed: "Sign-in could not be completed. Request a fresh link.",
     "ranking-invalid":
@@ -148,6 +152,7 @@ export default async function Admin({
             {r.record.sourceLabel}
           </a>
           <Review table="research_candidates" id={r.key} />
+          <Candidate id={r.key} data={r.record} />
         </details>
       ))}
       <h2>Published records</h2>
