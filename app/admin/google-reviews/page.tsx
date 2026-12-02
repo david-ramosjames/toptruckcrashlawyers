@@ -2,6 +2,7 @@ import Link from "next/link";
 import { authorizedDb } from "@/lib/editor";
 import { connected } from "@/lib/data";
 import MapsManager from "@/components/MapsManager";
+import portraits from "@/data/attorney-portraits.json";
 export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Google reviews · Editorial workspace",
@@ -26,7 +27,7 @@ export default async function Page({
     db
       .from("attorneys")
       .select(
-        "slug,name:profile->>name,firm:profile->>firm,city:profile->>city,state:profile->>stateCode",
+        "slug,name:profile->>name,firm:profile->>firm,city:profile->>city,state:profile->>stateCode,portrait:profile->>portraitUrl",
       )
       .eq("published", true)
       .order("slug"),
@@ -36,13 +37,31 @@ export default async function Page({
   ]);
   if (att.error || maps.error) throw Error("Office listings unavailable.");
   const requested = (await searchParams).attorney;
+  const missingPhotos = att.data.filter(
+    (row) => !row.portrait && !Object.hasOwn(portraits, row.slug),
+  );
   return (
     <div className="wrap interior">
       <Link className="inline" href="/admin/">
         Editorial workspace
       </Link>
       <h1>Google reviews</h1>
+      {missingPhotos.length > 0 && (
+        <details className="faq">
+          <summary>Profiles missing a portrait ({missingPhotos.length})</summary>
+          <ul>
+            {missingPhotos.map((row) => (
+              <li key={row.slug}>
+                <Link href={"/admin/google-reviews/?attorney=" + encodeURIComponent(row.slug)}>
+                  {row.name} · {row.city}, {row.state}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
       <MapsManager
+        key={requested || "directory"}
         initialSlug={att.data.find((row) => row.slug === requested)?.slug || ""}
         attorneys={att.data}
         mappings={Object.fromEntries(

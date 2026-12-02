@@ -1,5 +1,6 @@
 "use client";
 import { useState, useTransition } from "react";
+import { useRouter } from "next/navigation";
 import { savePortrait } from "@/app/admin/google-reviews/actions";
 export default function PortraitEditor({
   slug,
@@ -8,6 +9,7 @@ export default function PortraitEditor({
   slug: string;
   name: string;
 }) {
+  const router = useRouter();
   const [image, setImage] = useState(""),
     [source, setSource] = useState(""),
     [preview, setPreview] = useState(""),
@@ -77,6 +79,7 @@ export default function PortraitEditor({
               try {
                 await savePortrait(slug, preview, source);
                 setStatus("Portrait saved to the public profile.");
+                router.refresh();
               } catch {
                 setStatus(
                   "Portrait could not be saved. Check both URLs and your editor session.",
