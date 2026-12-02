@@ -1,6 +1,7 @@
 import "server-only";
 import { cache } from "react";
 import attorneys from "@/data/attorneys.json";
+import portraits from "@/data/attorney-portraits.json";
 import articles from "@/data/editorial.json";
 import { createClient } from "@supabase/supabase-js";
 import type { Attorney, Editorial, Ranking } from "./types";
@@ -22,8 +23,9 @@ export function publicDb(token?: string) {
   });
 }
 export const getAttorneys = cache(async (): Promise<Attorney[]> => {
+  const withPortrait = (a: Attorney): Attorney => ({...a, portraitSource: (portraits as Record<string,string>)[a.slug]});
   if (!connected)
-    return [...(attorneys as Attorney[])].sort((a, b) =>
+    return (attorneys as Attorney[]).map(withPortrait).sort((a, b) =>
       a.name.localeCompare(b.name),
     );
   const db = publicDb();
@@ -36,7 +38,7 @@ export const getAttorneys = cache(async (): Promise<Attorney[]> => {
       .order("slug")
       .range(i, i + 499);
     if (error) throw Error("Directory is temporarily unavailable");
-    rows.push(...data.map((r) => r.profile as Attorney));
+    rows.push(...data.map((r) => withPortrait(r.profile as Attorney)));
     if (data.length < 500) break;
   }
   return rows.sort((a, b) => a.name.localeCompare(b.name));

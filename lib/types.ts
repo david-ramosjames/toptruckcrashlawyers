@@ -1,4 +1,5 @@
 export type Attorney = {
+  portraitSource?: string;
   slug: string;
   name: string;
   firm: string;

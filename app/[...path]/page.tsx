@@ -17,6 +17,8 @@ import { SearchBox } from "@/components/Chrome";
 import { Library, Questions, ReadArticle, Sources } from "@/components/Content";
 import Policies from "@/components/Policies";
 import Submission from "@/components/Submission";
+import OfficeReviews from "@/components/OfficeReviews";
+import { ExternalLink } from "lucide-react";
 export const dynamic = "force-dynamic";
 type Props = {
   params: Promise<{ path: string[] }>;
@@ -62,8 +64,9 @@ type Person = Attorney & {
     disciplineSummary?: string;
   }[];
 };
-function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
+async function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
   const url = "/attorneys/" + a.slug + "/";
+  const listing = connected ? (await publicDb().from("attorney_maps").select("place_id,embed_url,listing_kind,checked_at").eq("attorney_slug",a.slug).maybeSingle()).data : null;
   return (
     <div className="split">
       <div className="prose">
@@ -73,7 +76,7 @@ function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
           <div>
             <dt>Law firm</dt>
             <dd>
-              <a href={"/law-firms/" + a.firmSlug + "/"}>{a.firm}</a>
+              <a href={a.website || "/law-firms/" + a.firmSlug + "/"}>{a.firm}</a>
             </dd>
           </div>
           <div>
@@ -85,6 +88,7 @@ function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
             </dd>
           </div>
         </dl>
+        <OfficeReviews slug={a.slug} name={a.name} firm={a.firm} location={a.city + ", " + a.stateCode} listing={listing} api={Boolean(process.env.GOOGLE_PLACES_API_KEY)} />
         {!!a.certifications?.length && (
           <>
             <h2>Certification records</h2>
@@ -123,6 +127,8 @@ function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
         <Sources
           items={[
             { label: a.sourceLabel, url: a.sourceUrl },
+            ...(a.portraitSource && ![a.sourceUrl,a.officeUrl,a.practiceUrl].includes(a.portraitSource)
+              ? [{label:"Portrait source",url:a.portraitSource}] : []),
             ...(a.officeUrl && a.officeUrl !== a.sourceUrl && a.officeUrl !== a.practiceUrl
               ? [{ label: "Attorney or office listing", url: a.officeUrl }]
               : []),
@@ -145,11 +151,6 @@ function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
           <br />
           {a.city}, {a.stateCode}
         </p>
-        {a.website && (
-          <a className="btn" href={a.website}>
-            Visit firm website
-          </a>
-        )}
         {a.phone && (
           <a className="inline" href={"tel:" + a.phone.replace(/[^+0-9]/g, "")}>
             {a.phone}
@@ -169,7 +170,8 @@ function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
             "@type": "Person",
             name: a.name,
             description: a.summary,
-            worksFor: { "@type": "LegalService", name: a.firm },
+            ...(a.portraitSource ? {image:absolute("/images/attorneys/"+a.slug+".webp")} : {}),
+            worksFor: { "@type": "LegalService", name: a.firm, url: a.website || undefined },
             sameAs: a.evidenceBasis === "firm-team" ? a.officeUrl && [a.officeUrl] : [a.sourceUrl],
           },
         }}
@@ -516,10 +518,15 @@ export default async function Page({ params, searchParams }: Props) {
       <Breadcrumbs
         items={[...(r.parent ? [r.parent] : []), [r.title, r.path]]}
       />
-      <div className="intro">
+      {r.kind === "person" && r.person ? <div className="intro profile-intro">
+        {r.person.portraitSource && <img className="profile-portrait" width="144" height="176" src={"/images/attorneys/"+r.person.slug+".webp"} alt={r.person.name} />}
+        <div><h1>{r.person.name}</h1><p>{r.desc}</p>
+          {r.person.website && <a className="btn profile-website" href={r.person.website}>Visit law firm website <ExternalLink size={16} aria-hidden="true" /></a>}
+        </div>
+      </div> : <div className="intro">
         <h1>{r.title}</h1>
         <p>{r.desc}</p>
-      </div>
+      </div>}
       {content}
     </div>
   );

@@ -1,0 +1,25 @@
+"use client";
+import { useState,useTransition } from "react";
+import { loadReviews } from "@/app/attorney-reviews";
+import type { GooglePlace } from "@/lib/google-places";
+import { mapLink, type MapListing } from "@/lib/map-links";
+import GoogleReviewCard from "./GoogleReviewCard";
+export default function OfficeReviews({ slug, firm, name, location, listing, api }: {
+  slug: string; firm: string; name: string; location: string; listing: MapListing | null; api: boolean
+}) {
+  const [place,setPlace] = useState<GooglePlace | null>(null);
+  const [failed,setFailed] = useState(false);
+  const [busy,start] = useTransition();
+  const who = listing?.listing_kind === "attorney" ? name : firm;
+  const url = mapLink(who + ", " + location,listing?.place_id);
+  return <section className="office-reviews" aria-label="Google Maps reviews">
+    <h2>{listing?.listing_kind === "attorney" ? "Attorney reviews" : "Law firm reviews"}</h2>
+    <p>{who} · {location}</p>
+    {listing?.embed_url && !place && <iframe className="office-map" src={listing.embed_url} title={"Google Maps listing for " + who} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />}
+    {api && listing?.place_id && !place && <button className="secondary" disabled={busy} onClick={() => start(async () => {
+      try { const result=await loadReviews(slug); setPlace(result); setFailed(!result); } catch { setFailed(true); }
+    })}>{busy ? "Loading reviews…" : "Show Google reviews"}</button>}
+    {failed && <p role="status">Reviews are temporarily unavailable here. You can open the listing on Google Maps.</p>}
+    {place ? <GoogleReviewCard place={place} /> : <p><a href={url}>{listing?.place_id ? "Read reviews on Google Maps" : "Find this office on Google Maps"}</a></p>}
+  </section>;
+}

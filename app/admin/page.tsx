@@ -113,6 +113,7 @@ export default async function Admin({
       <form action={signOut}>
         <button className="secondary">Sign out</button>
       </form>
+      <p><a className="btn" href="/admin/google-reviews/">Manage Google reviews</a></p>
       {notice && <p className="notice">{messages[notice]}</p>}
       <h2>Coverage and indexation</h2>
       <p>

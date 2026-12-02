@@ -68,6 +68,8 @@ export default function Policies({ kind }: { kind: string }) {
             professional information. Use the correction form to request removal
             of a submission.
           </p>
+          <h2>Google Maps and reviews</h2>
+          <p>Google supplies the embedded office maps and the reviews shown for connected listings. When a map loads, the browser connects to Google. Use of these features is subject to the <a href="https://maps.google.com/help/terms_maps/">Google Maps terms</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
           <h2>Contacting a lawyer</h2>
           <p>
             External links take you directly to a professional organization or
