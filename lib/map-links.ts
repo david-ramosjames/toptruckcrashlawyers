@@ -4,7 +4,15 @@ export type MapListing = {
   listing_kind: "attorney" | "office";
   checked_at: string;
 };
-export function mapLink(query: string, id?: string | null) {
+export function mapLink(query: string, id?: string | null, embed?: string | null) {
+  if (embed && !id) {
+    const source = new URL(embed);
+    const feature = source.searchParams.get("pb")?.match(/!1s0x[0-9a-f]+:(0x[0-9a-f]{1,16})!/i);
+    if (feature) {
+      return "https://maps.google.com/maps?cid=" + BigInt(feature[1]).toString();
+    }
+    query = source.searchParams.get("q") || query;
+  }
   const params = new URLSearchParams({ api: "1", query });
   if (id) params.set("query_place_id", id);
   return "https://www.google.com/maps/search/?" + params.toString();

@@ -24,7 +24,7 @@ export default function OfficeReviews({
   const [showSearch, setShowSearch] = useState(false);
   const [busy, start] = useTransition();
   const who = listing?.listing_kind === "attorney" ? name : firm;
-  const url = mapLink(who + ", " + location, listing?.place_id);
+  const url = mapLink(who + ", " + location, listing?.place_id, listing?.embed_url);
   return (
     <section className="office-reviews" aria-label="Google Maps reviews">
       <h2>
@@ -94,6 +94,8 @@ export default function OfficeReviews({
           <a href={url}>
             {listing?.place_id
               ? "Read reviews on Google Maps"
+              : listing?.embed_url
+              ? "Open this listing on Google Maps"
               : "Find this office on Google Maps"}
           </a>
         </p>

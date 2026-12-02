@@ -81,6 +81,7 @@ function Editor({
           href={mapLink(
             [attorney.firm, attorney.city, attorney.state].join(", "),
             listing?.place_id,
+            listing?.embed_url,
           )}
           target="_blank"
           rel="noreferrer"
