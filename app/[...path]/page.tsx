@@ -44,6 +44,7 @@ export async function generateMetadata({
 }
 type Person = Attorney & {
   practiceUrl?: string;
+  officeUrl?: string;
   certifications?: {
     name: string;
     issuer: string;
@@ -121,6 +122,9 @@ function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
         <Sources
           items={[
             { label: a.sourceLabel, url: a.sourceUrl },
+            ...(a.officeUrl && a.officeUrl !== a.sourceUrl && a.officeUrl !== a.practiceUrl
+              ? [{ label: "Attorney or office listing", url: a.officeUrl }]
+              : []),
             ...(a.practiceUrl && a.practiceUrl !== a.sourceUrl
               ? [
                   {
