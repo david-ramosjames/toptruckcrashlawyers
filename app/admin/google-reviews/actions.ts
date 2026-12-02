@@ -1,5 +1,6 @@
 "use server";
 import { authorizedDb } from "@/lib/editor";
+import { loadReviews } from "@/app/attorney-reviews";
 import { findPlaces, getPlace, type GooglePlace } from "@/lib/google-places";
 import {
   placeIdFromInput,
@@ -108,10 +109,11 @@ export async function refreshOffice(slug: string): Promise<Saved> {
     .single();
   if (!data) throw Error("Connect a Maps listing first.");
   const listing = data as MapListing;
-  const place =
-    listing.place_id && process.env.GOOGLE_PLACES_API_KEY
-      ? await getPlace(listing.place_id, true)
-      : null;
+  let place: GooglePlace | null = null;
+  if (process.env.GOOGLE_PLACES_API_KEY) {
+    if (listing.place_id) place = await getPlace(listing.place_id, true);
+    else if (listing.listing_kind === "office") place = await loadReviews(slug);
+  }
   if (!place && !listing.embed_url)
     throw Error(
       "A Google Places connection is required to refresh these reviews.",
