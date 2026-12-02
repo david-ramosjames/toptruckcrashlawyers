@@ -9,6 +9,7 @@ import {
   connected,
 } from "@/lib/data";
 import { slug, stateNames } from "@/lib/states";
+import lawyerResources from "@/data/state-lawyer-resources.json";
 import type { Attorney, Editorial, Ranking } from "@/lib/types";
 import { Breadcrumbs, JsonLd, absolute } from "@/lib/seo";
 import Directory from "@/components/Directory";
@@ -273,6 +274,9 @@ async function Listing({
   const relevantRanks = ranks.filter((score) =>
     all.some((a) => a.slug === score.attorney_slug),
   );
+  const stateResource = r.state && !r.city
+    ? lawyerResources[r.state as keyof typeof lawyerResources]
+    : undefined;
   function pageLink(p: number) {
     const params = new URLSearchParams();
     if (q) params.set("q", q);
@@ -334,9 +338,14 @@ async function Listing({
         {page > 1 && <a href={pageLink(page - 1)}>Previous page</a>}
         {skip + 12 < all.length && <a href={pageLink(page + 1)}>Next page</a>}
       </div>
-      {(law || stat) && (
+      {(law || stat || stateResource) && (
         <div className="prose">
           <h2>{r.state} resources</h2>
+          {stateResource && (
+            <p>
+              <a href={stateResource}>Public resources for finding a lawyer in {r.state}</a>
+            </p>
+          )}
           {stat && (
             <p>
               {r.state} recorded{" "}
