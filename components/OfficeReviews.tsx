@@ -45,7 +45,7 @@ export default function OfficeReviews({
           allowFullScreen
         />
       )}
-      {!listing?.embed_url && !(api && listing?.place_id) && (
+      {!listing?.embed_url && (!api || failed) && (
         <>
           {showSearch ? (
             <iframe
@@ -62,7 +62,7 @@ export default function OfficeReviews({
           )}
         </>
       )}
-      {api && listing?.place_id && !place && (
+      {api && !place && (
         <button
           className="secondary"
           disabled={busy}
@@ -83,8 +83,8 @@ export default function OfficeReviews({
       )}
       {failed && (
         <p role="status">
-          Reviews are temporarily unavailable here. You can open the listing on
-          Google Maps.
+          A matching review feed is unavailable here. Open Google Maps to check
+          the listing.
         </p>
       )}
       {place ? (

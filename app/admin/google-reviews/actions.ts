@@ -24,14 +24,44 @@ export async function lookupOffice(
     .eq("published", true)
     .single();
   if (!data) throw Error("Profile unavailable.");
-  const id = placeIdFromInput(input);
+  let value = input.trim();
+  if (/^https:\/\/maps\.app\.goo\.gl\/[A-Za-z0-9_-]+(?:[?#].*)?$/.test(value)) {
+    const redirection = await fetch(value, {
+      redirect: "manual",
+      cache: "no-store",
+      signal: AbortSignal.timeout(4500),
+    });
+    value = redirection.headers.get("location") || "";
+  }
+  const id = placeIdFromInput(value);
   if (id) return [await getPlace(id)];
-  let query = input.trim().slice(0, 200);
-  if (query.startsWith("https://") || !query)
-    query = [data.profile.firm, data.profile.city, data.profile.stateCode].join(
-      ", ",
-    );
-  return findPlaces(query);
+  let query = value;
+  if (/^https?:\/\//i.test(value)) {
+    const url = new URL(value);
+    const official = [
+      "www.google.com",
+      "maps.google.com",
+      "google.com",
+    ].includes(url.hostname);
+    const name =
+      official &&
+      (url.searchParams.get("query") ||
+        url.searchParams.get("q") ||
+        decodeURIComponent(
+          url.pathname.match(/\/maps\/place\/([^/]+)/)?.[1] || "",
+        ).replaceAll("+", " "));
+    query = [
+      name || data.profile.firm,
+      data.profile.city,
+      data.profile.stateCode,
+    ].join(", ");
+  }
+  return findPlaces(
+    (
+      query ||
+      [data.profile.firm, data.profile.city, data.profile.stateCode].join(", ")
+    ).slice(0, 250),
+  );
 }
 type Saved = { listing: MapListing; place: GooglePlace | null };
 export async function connectOffice(

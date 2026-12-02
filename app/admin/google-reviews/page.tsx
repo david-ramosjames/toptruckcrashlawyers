@@ -7,7 +7,11 @@ export const metadata = {
   title: "Google reviews · Editorial workspace",
   robots: { index: false, follow: false },
 };
-export default async function Page({ searchParams }: { searchParams: Promise<{ attorney?: string }> }) {
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<{ attorney?: string }>;
+}) {
   const db = connected ? await authorizedDb() : null;
   if (!db)
     return (
@@ -39,7 +43,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ a
       </Link>
       <h1>Google reviews</h1>
       <MapsManager
-        initialSlug={att.data.find(row => row.slug === requested)?.slug || ""}
+        initialSlug={att.data.find((row) => row.slug === requested)?.slug || ""}
         attorneys={att.data}
         mappings={Object.fromEntries(
           maps.data.map((row) => [row.attorney_slug, row]),
