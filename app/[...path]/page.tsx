@@ -45,6 +45,7 @@ export async function generateMetadata({
 type Person = Attorney & {
   practiceUrl?: string;
   officeUrl?: string;
+  evidenceBasis?: string;
   certifications?: {
     name: string;
     issuer: string;
@@ -66,7 +67,7 @@ function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
   return (
     <div className="split">
       <div className="prose">
-        <h2>Trucking litigation experience</h2>
+        <h2>{a.evidenceBasis === "firm-team" ? "Truck accident practice at this firm" : "Trucking litigation experience"}</h2>
         <p>{a.summary}</p>
         <dl className="detailsgrid">
           <div>
@@ -169,7 +170,7 @@ function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
             name: a.name,
             description: a.summary,
             worksFor: { "@type": "LegalService", name: a.firm },
-            sameAs: [a.sourceUrl],
+            sameAs: a.evidenceBasis === "firm-team" ? a.officeUrl && [a.officeUrl] : [a.sourceUrl],
           },
         }}
       />
