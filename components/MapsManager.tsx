@@ -42,7 +42,7 @@ export default function MapsManager({attorneys,mappings,api}:{attorneys:Attorney
   const list=attorneys.filter(a=>[a.name,a.firm,a.city,a.state].join(" ").toLowerCase().includes(text.trim().toLowerCase()));
   const a=attorneys.find(a=>a.slug===selected);
   return <><label className="map-filter">Find an attorney or office<input type="search" value={text} onChange={e=>setText(e.target.value)} placeholder="Name, law firm or city" /></label>
-    <label className="map-filter">Attorney<select value={selected} onChange={e=>setSelected(e.target.value)}><option value="">Select an attorney</option>
+    <label className="map-filter">Attorney<select aria-label="Attorney" value={selected} onChange={e=>setSelected(e.target.value)}><option value="">Select an attorney</option>
     {a && !list.some(row=>row.slug===selected) && <option value={a.slug}>{a.name}</option>}
     {list.map(row=><option key={row.slug} value={row.slug}>{row.name} · {row.city}, {row.state}{links[row.slug] ? " · connected" : ""}</option>)}</select></label>
     {!list.length && <p>No matching attorneys.</p>}
