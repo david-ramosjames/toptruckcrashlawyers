@@ -56,6 +56,8 @@ type Person = Attorney & {
     statusAsListed: string;
     sourceUrl: string;
     checkedAt: string;
+    disciplineUrl?: string;
+    disciplineSummary?: string;
   }[];
 };
 function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
@@ -96,12 +98,18 @@ function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
           <>
             <h2>Bar records</h2>
             {a.barAdmissions.map((b) => (
-              <p key={b.number}>
-                {b.stateCode} · Bar #{b.number} · {b.statusAsListed} as of{" "}
+              <p key={b.sourceUrl}>
+                {b.stateCode}{b.number && " · Bar #" + b.number} · {b.statusAsListed} as of{" "}
                 {b.checkedAt}. <a href={b.sourceUrl}>Check current status</a>
+                {b.disciplineUrl && b.disciplineSummary && (
+                  <><br />{b.disciplineSummary} <a href={b.disciplineUrl}>Court order</a></>
+                )}
               </p>
             ))}
           </>
+        )}
+        {!a.barAdmissions?.length && (
+          <p className="muted">State license check pending.</p>
         )}
         <h2>Directory review</h2>
         <p>
