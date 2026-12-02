@@ -16,7 +16,6 @@ import { SearchBox } from "@/components/Chrome";
 import { Library, Questions, ReadArticle, Sources } from "@/components/Content";
 import Policies from "@/components/Policies";
 import Submission from "@/components/Submission";
-import StateCards from "@/components/StateCards";
 export const dynamic = "force-dynamic";
 type Props = {
   params: Promise<{ path: string[] }>;
@@ -421,22 +420,30 @@ export default async function Page({ params, searchParams }: Props) {
         />
       );
       break;
-    case "states":
+    case "states": {
+      const counts = new Map<string, number>();
+      for (const attorney of all) {
+        counts.set(attorney.stateCode, (counts.get(attorney.stateCode) ?? 0) + 1);
+      }
       content = (
         <>
-          <h2>States with published profiles</h2>
-          <StateCards rows={all} />
           <h2>All 50 states</h2>
-          <div className="statelist">
-            {Object.values(stateNames).map((s) => (
-              <a key={s} href={"/" + slug(s) + "/"}>
-                {s}
-              </a>
-            ))}
-          </div>
+          <p className="muted">{all.length} attorney profiles across {counts.size} states.</p>
+          <nav className="statelist" aria-label="All 50 states">
+            {Object.entries(stateNames).map(([code, name]) => {
+              const count = counts.get(code) ?? 0;
+              return (
+                <a key={code} href={"/" + slug(name) + "/"}>
+                  <strong>{name}</strong>
+                  <span>{count === 0 ? "No profiles yet" : count === 1 ? "1 attorney" : count + " attorneys"}</span>
+                </a>
+              );
+            })}
+          </nav>
         </>
       );
       break;
+    }
     case "article":
       content = <ReadArticle a={r.article!} path={r.path} />;
       break;

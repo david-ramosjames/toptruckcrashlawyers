@@ -65,6 +65,7 @@ export default async function Home() {
             Browse by state <a href="/texas/">Texas</a>
             <a href="/california/">California</a>
             <a href="/florida/">Florida</a>
+            <a href="/states/">All 50 states</a>
           </div>
         </div>
       </section>
@@ -95,7 +96,7 @@ export default async function Home() {
               <h2>Browse attorneys by state</h2>
             </div>
             <a className="textlink" href="/states/">
-              View all states
+              View all 50 states
             </a>
           </div>
           <StateCards rows={rows} />
