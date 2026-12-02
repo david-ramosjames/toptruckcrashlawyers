@@ -532,6 +532,9 @@ footer {
 .map-manager,.map-filter { max-width:46rem; }
 .map-filter,.map-manager label { display:grid; gap:.3rem; margin:1rem 0; }
 .map-manager summary { cursor:pointer; margin:1rem 0; }
+.portrait-editor { border-top:1px solid var(--line); }
+.portrait-editor figure { margin:1rem 0; }
+.portrait-editor img { object-fit:contain; }
 @media(max-width:560px) {
   .profile-intro { align-items:flex-start; }
   .profile-portrait { width:84px; height:108px; }

@@ -23,7 +23,7 @@ export function publicDb(token?: string) {
   });
 }
 export const getAttorneys = cache(async (): Promise<Attorney[]> => {
-  const withPortrait = (a: Attorney): Attorney => ({...a, portraitSource: (portraits as Record<string,string>)[a.slug]});
+  const withPortrait = (a: Attorney): Attorney => ({...a, portraitSource: (a.portraitUrl && a.portraitSource) || (portraits as Record<string,string>)[a.slug]});
   if (!connected)
     return (attorneys as Attorney[]).map(withPortrait).sort((a, b) =>
       a.name.localeCompare(b.name),

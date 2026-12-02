@@ -51,7 +51,7 @@ export default function Directory({
       <ul className="results">
         {rows.map((a) => (
           <li key={a.slug} className="result">
-            {a.portraitSource && <img className="result-portrait" src={"/images/attorneys/"+a.slug+".webp"} alt="" width="64" height="80" loading="lazy" />}
+            {a.portraitSource && <img className="result-portrait" src={a.portraitUrl || "/images/attorneys/"+a.slug+".webp"} referrerPolicy="no-referrer" alt="" width="64" height="80" loading="lazy" />}
             <div className="result-info">
               <small>
                 <MapPin

@@ -22,6 +22,8 @@ The five-market launch covers Texas, Florida, California, Georgia and Illinois. 
 
 ## Editorial and assets
 
+Use `/admin/google-reviews/` to find an attorney, preview the correct Maps listing, and save it as an office or individual listing. Editors can refresh or disconnect a saved listing. Firm-published Maps embeds work without a key. For attributed written reviews, enable Places API (New) on a billing-enabled Google Cloud project, restrict a server key to that API, set `GOOGLE_PLACES_API_KEY` in Vercel Production, and deploy. Google supplies reviews when requested. Supabase stores the listing connection and refresh time.
+
 Legal reference articles identify sources and outstanding legal review. The research section includes the original five-state selection, definitions, limitations and CSV. Published laws awaiting legal review, thin geographic pages, search and filters are excluded from indexation. Sitemaps are generated from published records.
 
 The truck photograph is an original generated illustration. State silhouettes are derived from the Census-based us-atlas dataset. Font files and their licenses are bundled in `public/fonts/`.

@@ -182,6 +182,7 @@ export default async function Admin({
                   Source record
                 </a>{" "}
                 · {a.profile.checkedAt}
+                {a.published && <> · <a className="inline" href={"/admin/google-reviews/?attorney=" + encodeURIComponent(a.slug)}>Manage reviews and portrait</a></>}
               </p>
             </div>
             <Visibility kind="attorney" slug={a.slug} published={a.published} />

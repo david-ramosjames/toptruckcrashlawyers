@@ -170,7 +170,7 @@ async function Profile({ a, rank }: { a: Person; rank?: Ranking }) {
             "@type": "Person",
             name: a.name,
             description: a.summary,
-            ...(a.portraitSource ? {image:absolute("/images/attorneys/"+a.slug+".webp")} : {}),
+            ...(a.portraitSource ? {image:a.portraitUrl || absolute("/images/attorneys/"+a.slug+".webp")} : {}),
             worksFor: { "@type": "LegalService", name: a.firm, url: a.website || undefined },
             sameAs: a.evidenceBasis === "firm-team" ? a.officeUrl && [a.officeUrl] : [a.sourceUrl],
           },
@@ -519,7 +519,7 @@ export default async function Page({ params, searchParams }: Props) {
         items={[...(r.parent ? [r.parent] : []), [r.title, r.path]]}
       />
       {r.kind === "person" && r.person ? <div className="intro profile-intro">
-        {r.person.portraitSource && <img className="profile-portrait" width="144" height="176" src={"/images/attorneys/"+r.person.slug+".webp"} alt={r.person.name} />}
+        {r.person.portraitSource && <img className="profile-portrait" width="144" height="176" src={r.person.portraitUrl || "/images/attorneys/"+r.person.slug+".webp"} referrerPolicy="no-referrer" alt={r.person.name} />}
         <div><h1>{r.person.name}</h1><p>{r.desc}</p>
           {r.person.website && <a className="btn profile-website" href={r.person.website}>Visit law firm website <ExternalLink size={16} aria-hidden="true" /></a>}
         </div>
